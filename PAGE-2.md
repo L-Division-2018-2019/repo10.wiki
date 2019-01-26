@@ -3,6 +3,12 @@
 2. http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 3. http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
+5. https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
+6. http://ijermce.com/abstract.php?id=4223
+7. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
+8. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
+9. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
+10. 
 # LINKS AND REFERENCES
 1. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 2. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiB2vLy54rgAhURfX0KHfD_DWcQjRx6BAgBEAU&url=https%3A%2F%2Fnevonprojects.com%2Fautomatic-paper-cutting-machine-using-geneva-mechanism%2F&psig=AOvVaw24kt7wbNZK6TlLshL8YQyq&ust=1548570254885442
