@@ -2,6 +2,7 @@
 1. https://www.scribd.com/document/342564325/paper-cutting-machine
 2. http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 3. http://ijrcs.org/wp-content/uploads/201807014.pdf
+4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
 # LINKS AND REFERENCES
 1. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 2. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiB2vLy54rgAhURfX0KHfD_DWcQjRx6BAgBEAU&url=https%3A%2F%2Fnevonprojects.com%2Fautomatic-paper-cutting-machine-using-geneva-mechanism%2F&psig=AOvVaw24kt7wbNZK6TlLshL8YQyq&ust=1548570254885442
