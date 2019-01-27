@@ -8,7 +8,7 @@
 7. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
 8. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
 9. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
-10. 
+
 # COMPONENTS NEEDED
 ## 1. Stepper Motor
 Stepper Motor is a brushless DC motor which divides the entire rotation into equal steps. It is capable of converting a train of pulses into a precisely defined increment in the shaft position. Each pulse rotates the shaft by a fixed angle. [8]
