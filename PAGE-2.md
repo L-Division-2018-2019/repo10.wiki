@@ -21,13 +21,16 @@ The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontr
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [12]
 
+
+<caption>Table 1. Information collected by Various Sources</caption>
 <TABLE>
-<TR>
-<TD> Sl. no.</TD> <TD> Components or parts used </TD> <TD> Mechanisms / Working Principle identified </TD> <TD> Links </TD> </TR>
-<TR> <TD> </TD> <TD> Electronic | Mechanical </TD> </TR> 
-
+<TR><TD> Sl. no.</TD> <TD colspan="2"> Components or parts used </TD> <TD> Mechanisms / Working Principle identified </TD> <TD> Links </TD> </TR>
+<TR> <TD> </TD> <TD> Electronic </TD> <TD> Mechanical </TD> <TD> </TD><TD> </TD> </TR>
+<TR> <TD> 01 </TD> <TD> Stepper Motor </TD> <TD> </TD> <TD> Attraction and Repulsion between Unlike and Like Poles respectively on changing the polarity of the magnets by passing current through it </TD> <TD> https://en.wikipedia.org/wiki/Stepper_motor </TD> </TR>
+<TR> <TD> 02</TD> <TD> Arduino </TD> <TD> </TD> <TD> Controlling of various devices connected to it based on the program code written in Arduino IDE software </TD><TD>https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html </TD> </TR>
+<TR> <TD>03</TD> <TD>  </TD> <TD> Rollers </TD> <TD>They transmit things along its circumference from top to bottom while rotating clockwise and from bottom to top while rotating anti-clockwise</TD><TD> </TD> </TR>
+<TR> <TD>04</TD> <TD>  </TD> <TD> Thermocol Cutter </TD> <TD>Sharp edges have low surface area and thus apply more pressure for even small forces, seperating the particles of an object</TD><TD> </TD> </TR> 
 </TABLE>
-
 
 # LINKS AND REFERENCES
 1. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
