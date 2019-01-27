@@ -21,9 +21,18 @@ The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontr
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [12]
 
-| Sl. no. | Components or Parts used | Mechanism / Working principle identified | Links |
-          | Electronic | Mechanical  |
-|---------|------------|-------------|------------------------------------------|-------|
+/***
+| _Sl. no._ | _Components or parts used_ | _Mechanisms / Working Principle identified_ | _Links_ |
+|           |----------------------------|                                             |         |
+|           | _Electronic_ | _Mechanical_|                                             |         |
+|-----------|--------------|-------------|---------------------------------------------|---------|
+|01         | Stepper Motor|             | Attraction and Repulsion between Unlike and |         |
+|           |              |             | Like poles on changing current through the  |         |
+|           |              |             | conductors                                  |         |
+|-----------|--------------|-------------|---------------------------------------------|---------|
+***/
+
+
 # LINKS AND REFERENCES
 1. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 2. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiB2vLy54rgAhURfX0KHfD_DWcQjRx6BAgBEAU&url=https%3A%2F%2Fnevonprojects.com%2Fautomatic-paper-cutting-machine-using-geneva-mechanism%2F&psig=AOvVaw24kt7wbNZK6TlLshL8YQyq&ust=1548570254885442
