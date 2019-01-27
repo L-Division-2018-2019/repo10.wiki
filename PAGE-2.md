@@ -21,16 +21,12 @@ The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontr
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [12]
 
-/***
-| _Sl. no._ | _Components or parts used_ | _Mechanisms / Working Principle identified_ | _Links_ |
-|           |----------------------------|                                             |         |
-|           | _Electronic_ | _Mechanical_|                                             |         |
-|-----------|--------------|-------------|---------------------------------------------|---------|
-|01         | Stepper Motor|             | Attraction and Repulsion between Unlike and |         |
-|           |              |             | Like poles on changing current through the  |         |
-|           |              |             | conductors                                  |         |
-|-----------|--------------|-------------|---------------------------------------------|---------|
-***/
+<TABLE>
+<TR>
+<TD> Sl. no.</TD> <TD> Components or parts used </TD> <TD> Mechanisms / Working Principle identified </TD> <TD> Links </TD> </TR>
+<TR> <TD> </TD> <TD> Electronic | Mechanical </TD> </TR> 
+
+</TABLE>
 
 
 # LINKS AND REFERENCES
