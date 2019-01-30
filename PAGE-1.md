@@ -84,13 +84,13 @@ Scissors are a pair of metal blades pivoted so that the sharpened edges slide ag
 </TABLE>
 
 ## LINKS AND REFERENCES
-1. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
-2. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiB2vLy54rgAhURfX0KHfD_DWcQjRx6BAgBEAU&url=https%3A%2F%2Fnevonprojects.com%2Fautomatic-paper-cutting-machine-using-geneva-mechanism%2F&psig=AOvVaw24kt7wbNZK6TlLshL8YQyq&ust=1548570254885442
-3. https://youtu.be/pFVnrjB2gKU
-4. https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwimrefD7IrgAhXSWysKHRSxCkUQjRx6BAgBEAU&url=http%3A%2F%2Fsikhandarmachinery.com%2Fproducts-detail-SEMI_45_AUTO%2BCORRUGATED%2BROTARY%2BDIE%2BCUTTING%2BMACHINE.html&psig=AOvVaw29qEsZ2QhtZbNVDOC5Q8rD&ust=1548571496151448
-5. https://youtu.be/oBQ3X0yRpAo
-6. https://youtu.be/M6Vu3OT-UKg
-7. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjK3PKWmovgAhVZaCsKHbmkB3MQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM6Vu3OT-UKg&psig=AOvVaw2quEWuK7NwmJ9Wz0JCm5yK&ust=1548583753102201
+1. https://en.wikipedia.org/wiki/Paper_cutter
+2. https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
+3. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiB2vLy54rgAhURfX0KHfD_DWcQjRx6BAgBEAU&url=https%3A%2F%2Fnevonprojects.com%2Fautomatic-paper-cutting-machine-using-geneva-mechanism%2F&psig=AOvVaw24kt7wbNZK6TlLshL8YQyq&ust=1548570254885442
+4. https://youtu.be/pFVnrjB2gKU
+5. https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwimrefD7IrgAhXSWysKHRSxCkUQjRx6BAgBEAU&url=http%3A%2F%2Fsikhandarmachinery.com%2Fproducts-detail-SEMI_45_AUTO%2BCORRUGATED%2BROTARY%2BDIE%2BCUTTING%2BMACHINE.html&psig=AOvVaw29qEsZ2QhtZbNVDOC5Q8rD&ust=1548571496151448
+6. https://youtu.be/oBQ3X0yRpAo
+6. https://youtu.be/M6Vu3OT-UKg 
 8. https://en.wikipedia.org/wiki/Stepper_motor
 9. https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
 10. https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
