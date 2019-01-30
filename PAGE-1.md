@@ -13,7 +13,9 @@ Fig.1.Geneva Mechanism
 ## 2. ROTARY PAPER CUTTING MACHINE
 This mechanism mainly uses a large number of rollers. The long paper is fed to the initial roller. The paper series is taken throughout the machine using rollers. It cuts large paper rolls into rectangular paper sheets. At last, the paper sheets are collected in a built container. Similar machines are used in Newspaper printing factories. The maximum speed of the rollers is maintained at 350 m/min. [3]
 
+![](https://user-images.githubusercontent.com/46915215/51979262-b15dbd80-24b2-11e9-8f9a-94036423b891.png)
 
+Fig.2.Rotary Paper Cutting Machine[4]
 
 ## 3. SEMI AUTO HYDRAULIC PAPER CUTTING MACHINE
 In this mechanism, a hollow vessel without top and base, of the required shape into which the paper is to be cut, is kept on a bunch of paper. The edges of the vessel are sharp. A typical piston presses the vessel against the bunch of paper. Since the edges of the vessel are highly sharp, the vessel gets into the paper bunch and the paper gets cut in the shape of the vessel. [5]
