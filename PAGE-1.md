@@ -42,8 +42,9 @@ Fig.3.Stepper Motor [9]
 ## 2. Arduino Mega
 The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduuino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [10]
 
-[Fig . 4. Arduino Mega 2560](https://www.google.com/imgres?imgurl=https%3A%2F%2Fstore-cdn.arduino.cc%2Fusa%2Fcatalog%2Fproduct%2Fcache%2F1%2Fimage%2F520x330%2F604a3538c15e081937dbfbd20aa60aad%2Fa%2F0%2Fa000067_featured_1_.jpg&imgrefurl=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&docid=GcQtPfF4nu1abM&tbnid=orUU--jvew4krM%3A&vet=10ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA..i&w=520&h=330&hl=en-IN&authuser=0&bih=754&biw=1536&q=arduino%20mega%20working&ved=0ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA&iact=mrc&uact=8) [11]
+![](https://user-images.githubusercontent.com/46915215/51979427-1dd8bc80-24b3-11e9-94df-480bc9de8a8c.png)
 
+Fig.4.Arduino 2560[11]
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [12]
 
