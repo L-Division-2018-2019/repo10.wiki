@@ -26,7 +26,7 @@ In this mechanism, a hollow vessel without top and base, of the required shape i
 ## PAPER CUTTING MACHINE RESEARCH PAPERS 
 1. Geneva Mechanism is the most commonly used and in-expensive method of paper cutting. Geneva converts continuous rotation of the sprockets into discrete pulses thus making the scissors cut paper at regular time intervals. This machine saves timing of measuring the length of each piece of paper. Timing is the most important factor in this mechanism.
 https://www.scribd.com/document/342564325/paper-cutting-machine
-2. 
+2. The design and analysis of paper cutting machine included the comparison of position,velocity,acceleration and jerk between the classical Geneva wheel mechanism and proposed mechanism. This analysis presents a kinematic study of incorporating Geneva wheels in the system and thus obtaining the papers cut in equal size and dimensions. Also, to obtain the paper pieces cut in varying lengths, an elliptical crank should be used. 
 http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 3. http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
