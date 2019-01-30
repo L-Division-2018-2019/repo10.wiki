@@ -51,6 +51,7 @@ Rollers are needed to feed the paper into the body of the machine and razor blad
 <TR> <TD>03</TD> <TD>  </TD> <TD> Rollers </TD> <TD>They transmit things along its circumference from top to bottom while rotating clockwise and from bottom to top while rotating anti-clockwise</TD><TD> </TD> </TR>
 <TR> <TD>04</TD> <TD>  </TD> <TD> Thermocol Cutter </TD> <TD>Sharp edges have low surface area and thus apply more pressure for even small forces, seperating the particles of an object</TD><TD> </TD> </TR> 
 </TABLE>
+
 # DIRECT SOLUTIONS TO THE NEED STATEMENT
 ## 1. MANUAL CUTTING
 A Paper can be cut into two pieces by applying force on the paper in opposite directions with some distance in between. But this method of paper cutting does not ensure linear or perfect cutting of paper.
