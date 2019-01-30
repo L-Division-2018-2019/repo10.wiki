@@ -40,6 +40,7 @@ Fig.3.Stepper Motor [9]
 The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduuino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [10]
 
 [Fig . 4. Arduino Mega 2560](https://www.google.com/imgres?imgurl=https%3A%2F%2Fstore-cdn.arduino.cc%2Fusa%2Fcatalog%2Fproduct%2Fcache%2F1%2Fimage%2F520x330%2F604a3538c15e081937dbfbd20aa60aad%2Fa%2F0%2Fa000067_featured_1_.jpg&imgrefurl=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&docid=GcQtPfF4nu1abM&tbnid=orUU--jvew4krM%3A&vet=10ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA..i&w=520&h=330&hl=en-IN&authuser=0&bih=754&biw=1536&q=arduino%20mega%20working&ved=0ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA&iact=mrc&uact=8) [11]
+
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [12]
 
@@ -84,7 +85,7 @@ Scissors are a pair of metal blades pivoted so that the sharpened edges slide ag
 6. https://youtu.be/M6Vu3OT-UKg
 7. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjK3PKWmovgAhVZaCsKHbmkB3MQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DM6Vu3OT-UKg&psig=AOvVaw2quEWuK7NwmJ9Wz0JCm5yK&ust=1548583753102201
 8. https://en.wikipedia.org/wiki/Stepper_motor
-9. https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj5sdPbtZXgAhUHeisKHavrDgEQjRx6BAgBEAU&url=https%3A%2F%2Fwww.inventables.com%2Ftechnologies%2Fstepper-motor-nema-17%3Frecommended%3Dproduct&psig=AOvVaw3JzR8pmdDdCVvAsPcR3NhA&ust=1548934741997277
+9. https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
 10. https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
 11. https://www.google.com/imgres?imgurl=https%3A%2F%2Fstore-cdn.arduino.cc%2Fusa%2Fcatalog%2Fproduct%2Fcache%2F1%2Fimage%2F520x330%2F604a3538c15e081937dbfbd20aa60aad%2Fa%2F0%2Fa000067_featured_1_.jpg&imgrefurl=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&docid=GcQtPfF4nu1abM&tbnid=orUU--jvew4krM%3A&vet=10ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA..i&w=520&h=330&hl=en-IN&authuser=0&bih=754&biw=1536&q=arduino%20mega%20working&ved=0ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA&iact=mrc&uact=8
 12. https://blog.arduino.cc/2018/06/15/an-automated-paper-cutter/
