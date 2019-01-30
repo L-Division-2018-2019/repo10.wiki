@@ -8,7 +8,7 @@ Internet and YouTube videos.
 Geneva Mechanism is used in automated paper cutting machine. This system cuts the paper into pieces of equal length. The whole system works on a 12 V DC Motor. A shaft set is used to connect the Motor to the scissor, so that the cutting takes place at regular intervals. The scissor through a shaft is first connected to a Sprocket. This is joined to another sprocket through a rotating chain. The second sprocket connects the Geneva wheel. Geneva wheel ensures equal amount of paper feeding into the machine at each interval. A proper supporting frame is needed to maintain the co-ordination between the feeding and cutting of paper. [1]
 
 ![](https://user-images.githubusercontent.com/46915215/51920022-95064600-240a-11e9-91c8-b1a87863a201.png)
-Fig.1.Geneva Mechanism
+Fig.1.Geneva Mechanism[2]
 
 ## 2. ROTARY PAPER CUTTING MACHINE
 This mechanism mainly uses a large number of rollers. The long paper is fed to the initial roller. The paper series is taken throughout the machine using rollers. It cuts large paper rolls into rectangular paper sheets. At last, the paper sheets are collected in a built container. Similar machines are used in Newspaper printing factories. The maximum speed of the rollers is maintained at 350 m/min. [3]
@@ -38,6 +38,7 @@ Stepper Motor is a brushless DC motor which divides the entire rotation into equ
 ![](https://user-images.githubusercontent.com/46915215/51978961-c2f29580-24b1-11e9-86ef-3ef70a1d8d89.png)
 
 Fig.3.Stepper Motor [9]
+
 ## 2. Arduino Mega
 The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduuino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [10]
 
