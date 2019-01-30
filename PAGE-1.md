@@ -24,7 +24,7 @@ Fig.2.Rotary Paper Cutting Machine[4]
 In this mechanism, a hollow vessel without top and base, of the required shape into which the paper is to be cut, is kept on a bunch of paper. The edges of the vessel are sharp. A typical piston presses the vessel against the bunch of paper. Since the edges of the vessel are highly sharp, the vessel gets into the paper bunch and the paper gets cut in the shape of the vessel. [5]
 
 ## PAPER CUTTING MACHINE RESEARCH PAPERS 
-1. https://www.scribd.com/document/342564325/paper-cutting-machine
+1. https://youtu.be/M6Vu3OT-UKg
 2. http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 3. http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
