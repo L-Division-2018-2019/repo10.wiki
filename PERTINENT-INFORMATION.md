@@ -45,8 +45,10 @@ https://youtu.be/M6Vu3OT-UKg
 https://youtu.be/LmWvj8e2gKY
 11. The below link describes a DIY paper cutting machine. The blade from a sharpener is taken and attached to a motor. This system is given an appropriate covering body using a box. As the motor is switched on, The partial blade which is remains ot of the box start rotating at high speed and thus cutting anything that comes in between, just as like a fan.    
 https://youtu.be/eT1S71FJuvA
-12. https://youtu.be/fEpU9VhhmJw
-13. https://youtu.be/fz1Qfw5xuaY
+12. This is a simple DIY paper cutting project, which needs two plastic sharp edged scales and a scissor. The system uses two scales to fix the length of the paper. One scale is fixed, whereas the other scale is movable, and the whole setup rests on a glass base. A Cutter is used to cut the paper.  
+https://youtu.be/fEpU9VhhmJw
+13.  
+https://youtu.be/fz1Qfw5xuaY
 14. https://youtu.be/s_sO9LB0koE
 
 ## COMPONENTS NEEDED
@@ -109,6 +111,6 @@ Scissors are a pair of metal blades pivoted so that the sharpened edges slide ag
 8. https://dzevsq2emy08i.cloudfront.net/paperclip/technology_image_uploaded_images/23984/large/Nema%2017.jpg?1372864563
 9. https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
 10. https://www.google.com/imgres?imgurl=https%3A%2F%2Fstore-cdn.arduino.cc%2Fusa%2Fcatalog%2Fproduct%2Fcache%2F1%2Fimage%2F520x330%2F604a3538c15e081937dbfbd20aa60aad%2Fa%2F0%2Fa000067_featured_1_.jpg&imgrefurl=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&docid=GcQtPfF4nu1abM&tbnid=orUU--jvew4krM%3A&vet=10ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA..i&w=520&h=330&hl=en-IN&authuser=0&bih=754&biw=1536&q=arduino%20mega%20working&ved=0ahUKEwiD3tn2o43gAhXKF3IKHYDtCMMQMwhpKAAwAA&iact=mrc&uact=8
-11. https://blog.arduino.cc/2018/06/15/an-automated-paper-cutter/
+11.https://blog.arduino.cc/2018/06/15/an-automated-paper-cutter/
 12. https://en.wikipedia.org/wiki/Scissors
 13. http://ijaerd.com/papers/special_papers/ME-051.pdf
