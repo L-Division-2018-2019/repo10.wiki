@@ -47,9 +47,10 @@ https://youtu.be/LmWvj8e2gKY
 https://youtu.be/eT1S71FJuvA
 12. This is a simple DIY paper cutting project, which needs two plastic sharp edged scales and a scissor. The system uses two scales to fix the length of the paper. One scale is fixed, whereas the other scale is movable, and the whole setup rests on a glass base. A Cutter is used to cut the paper.  
 https://youtu.be/fEpU9VhhmJw
-13.  
+13. This link shows the actual working of a Geneva paper cutting machine, which is attached to a similar software as Arduino to control the rotating of the shaft attached to the scissor and the paper feeding rollers, automatically. The user has to set the number of pieces and start to get the paper cut.  
 https://youtu.be/fz1Qfw5xuaY
-14. https://youtu.be/s_sO9LB0koE
+14.  
+https://youtu.be/s_sO9LB0koE
 
 ## COMPONENTS NEEDED
 ### 1. Stepper Motor
