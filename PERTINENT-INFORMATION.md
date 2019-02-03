@@ -38,7 +38,8 @@ https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
 https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
 7. The article describes a novel indexing mechanism to improve the productivity of the paper cutting machines. the mechanism is based on dual light sources and an optical detector. 
 https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
-8. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
+8. 
+http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
 9. The below link shows the working of a DIY Arduino based paper cutting machine. Arduino Mega 2560 is used to control and co-ordinate the various components of the machine. The user has to enter the number of pieces to be cut and total length of the paper to be fed. The cutting process is carried out by the Arduino on its own.   
 https://youtu.be/M6Vu3OT-UKg
 10. The below link shows the making of a mechanical tool to cut papers easily. Materials used are Wooden bars of given dimensions, screws, door  and a blade. The tool is easy to use and has a good grip.
@@ -49,8 +50,6 @@ https://youtu.be/eT1S71FJuvA
 https://youtu.be/fEpU9VhhmJw
 13. This link shows the actual working of a Geneva paper cutting machine, which is attached to a similar software as Arduino to control the rotating of the shaft attached to the scissor and the paper feeding rollers, automatically. The user has to set the number of pieces and start to get the paper cut.  
 https://youtu.be/fz1Qfw5xuaY
-14.  
-https://youtu.be/s_sO9LB0koE
 
 ## COMPONENTS NEEDED
 ### 1. Stepper Motor
