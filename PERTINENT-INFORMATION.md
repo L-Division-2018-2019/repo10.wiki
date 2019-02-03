@@ -36,7 +36,7 @@ http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
 https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
 6. The annexed engraving is a perspective view of a machine for cutting papers and pasteboard. The nature of improvement consists in having an adjustable knife or a cutter placed within a sliding stock, and so arranged that the knife or cutter may be regulated to cut the required depth by merely turning the handles by which the sliding stock can be moved upon the bed.   
 https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
-7.  
+7. The article describes a novel indexing mechanism to improve the productivity of the paper cutting machines. the mechanism is based on dual light sources and an optical detector. 
 https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
 8. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
 9. https://youtu.be/M6Vu3OT-UKg
