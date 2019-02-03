@@ -41,9 +41,10 @@ https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
 8. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
 9. The below link shows the working of a DIY Arduino based paper cutting machine. Arduino Mega 2560 is used to control and co-ordinate the various components of the machine. The user has to enter the number of pieces to be cut and total length of the paper to be fed. The cutting process is carried out by the Arduino on its own.   
 https://youtu.be/M6Vu3OT-UKg
-10. 
+10. The below link shows the making of a mechanical tool to cut papers easily. Materials used are Wooden bars of given dimensions, screws, door  and a blade. The tool is easy to use and has a good grip.
 https://youtu.be/LmWvj8e2gKY
-11. https://youtu.be/eT1S71FJuvA
+11.  
+https://youtu.be/eT1S71FJuvA
 12. https://youtu.be/fEpU9VhhmJw
 13. https://youtu.be/fz1Qfw5xuaY
 14. https://youtu.be/s_sO9LB0koE
