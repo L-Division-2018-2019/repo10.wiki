@@ -17,7 +17,7 @@ This mechanism mainly uses a large number of rollers. The long paper is fed to t
 
 ![](https://user-images.githubusercontent.com/46915215/51979262-b15dbd80-24b2-11e9-8f9a-94036423b891.png)
 
-Fig.2.Rotary Paper Cutting Machine[5]
+<p align="center">Fig.2.Rotary Paper Cutting Machine[5]</p>
 
 ### 3. SEMI AUTO HYDRAULIC PAPER CUTTING MACHINE
 In this mechanism, a hollow vessel without top and base, of the required shape into which the paper is to be cut, is kept on a bunch of paper. The edges of the vessel are sharp. A typical piston presses the vessel against the bunch of paper. Since the edges of the vessel are highly sharp, the vessel gets into the paper bunch and the paper gets cut in the shape of the vessel. [6]
@@ -54,14 +54,14 @@ Stepper Motor is a brushless DC motor which divides the entire rotation into equ
  
 ![](https://user-images.githubusercontent.com/46915215/51978961-c2f29580-24b1-11e9-86ef-3ef70a1d8d89.png)
 
-Fig.3.Stepper Motor [8]
+<p align="center">Fig.3.Stepper Motor [8]</p>
 
 ### 2. Arduino Mega
 The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduuino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [9]
 
 ![](https://user-images.githubusercontent.com/46915215/51979427-1dd8bc80-24b3-11e9-94df-480bc9de8a8c.png)
 
-Fig.4.Arduino 2560[10]
+<p align="center">Fig.4.Arduino 2560[10]</p>
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [11]
 
