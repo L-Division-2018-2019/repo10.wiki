@@ -43,7 +43,7 @@ https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
 https://youtu.be/M6Vu3OT-UKg
 10. The below link shows the making of a mechanical tool to cut papers easily. Materials used are Wooden bars of given dimensions, screws, door  and a blade. The tool is easy to use and has a good grip.
 https://youtu.be/LmWvj8e2gKY
-11.  
+11. The below link describes a DIY paper cutting machine. The blade from a sharpener is taken and attached to a motor. This system is given an appropriate covering body using a box. As the motor is switched on, The partial blade which is remains ot of the box start rotating at high speed and thus cutting anything that comes in between, just as like a fan.    
 https://youtu.be/eT1S71FJuvA
 12. https://youtu.be/fEpU9VhhmJw
 13. https://youtu.be/fz1Qfw5xuaY
