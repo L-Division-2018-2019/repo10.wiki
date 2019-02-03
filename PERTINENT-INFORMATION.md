@@ -26,9 +26,10 @@ In this mechanism, a hollow vessel without top and base, of the required shape i
 ## PAPER CUTTING MACHINE RESEARCH PAPERS 
 1. Geneva Mechanism is a where the paper is cut in regular intervals and the feeding of paper is done at constant sepped with the help of a roller, so that each paper piece is cut of equal size and dimensions. Geneva drive is wheel which converts the continuous motion of the motor to intermittent motion of the scissor. The scissor is tied with a spring which brings back the scissor to its original position after cutting the paper. 
 https://www.scribd.com/document/342564325/paper-cutting-machine
-2.  
+2. Geneva mechanism of paper cutting consists of the parts namely, Geneva wheel, rotating disc bearing, frame and DC motor. The rotating drive wheel connected to the motor has a pin which enters the slots provided in the Geneva wheel and rotates the wheel each time by some angle. If there are N slots in the wheel, then at each step the wheel is rotated by 360/N angle and correspondingly the scissor cuts the paper. If we want paper of varying dimensions, an elliptical geneva crank should be used.   
 http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
-3. http://ijrcs.org/wp-content/uploads/201807014.pdf
+3.  
+http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
 5. https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
 6. http://ijermce.com/abstract.php?id=4223
