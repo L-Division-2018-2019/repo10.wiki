@@ -24,8 +24,10 @@ Fig.2.Rotary Paper Cutting Machine[5]
 In this mechanism, a hollow vessel without top and base, of the required shape into which the paper is to be cut, is kept on a bunch of paper. The edges of the vessel are sharp. A typical piston presses the vessel against the bunch of paper. Since the edges of the vessel are highly sharp, the vessel gets into the paper bunch and the paper gets cut in the shape of the vessel. [6]
 
 ## PAPER CUTTING MACHINE RESEARCH PAPERS 
-1. https://www.scribd.com/document/342564325/paper-cutting-machine
-2. http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
+1. Geneva Mechanism is a where the paper is cut in regular intervals and the feeding of paper is done at constant sepped with the help of a roller, so that each paper piece is cut of equal size and dimensions. Geneva drive is wheel which converts the continuous motion of the motor to intermittent motion of the scissor. The scissor is tied with a spring which brings back the scissor to its original position after cutting the paper. 
+https://www.scribd.com/document/342564325/paper-cutting-machine
+2.  
+http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 3. http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
 5. https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
