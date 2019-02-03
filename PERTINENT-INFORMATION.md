@@ -34,17 +34,15 @@ http://ijrcs.org/wp-content/uploads/201807014.pdf
 http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
 5.  By increasing or decreasing the number of slots in the Geneva wheel, one can control the time interval of paper cutting and thus the length of each paper piece cut. The number of slots chosen can be four, six or any higher number. The basic criterion that has to be maintained while making Geneva wheel of any number of slots is that, the pin has to enter and leave the slots radially.
 https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
-6.  
-http://ijermce.com/abstract.php?id=4223
-7. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
-8. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
-9. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
-10. https://youtu.be/M6Vu3OT-UKg
-11. https://youtu.be/LmWvj8e2gKY
-12. https://youtu.be/eT1S71FJuvA
-13. https://youtu.be/fEpU9VhhmJw
-14. https://youtu.be/fz1Qfw5xuaY
-15. https://youtu.be/s_sO9LB0koE
+6. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
+7. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
+8. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
+9. https://youtu.be/M6Vu3OT-UKg
+10. https://youtu.be/LmWvj8e2gKY
+11. https://youtu.be/eT1S71FJuvA
+12. https://youtu.be/fEpU9VhhmJw
+13. https://youtu.be/fz1Qfw5xuaY
+14. https://youtu.be/s_sO9LB0koE
 
 ## COMPONENTS NEEDED
 ### 1. Stepper Motor
