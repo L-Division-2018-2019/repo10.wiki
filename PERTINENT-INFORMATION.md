@@ -28,11 +28,12 @@ In this mechanism, a hollow vessel without top and base, of the required shape i
 https://www.scribd.com/document/342564325/paper-cutting-machine
 2. Geneva mechanism of paper cutting consists of the parts namely, Geneva wheel, rotating disc bearing, frame and DC motor. The rotating drive wheel connected to the motor has a pin which enters the slots provided in the Geneva wheel and rotates the wheel each time by some angle. If there are N slots in the wheel, then at each step the wheel is rotated by 360/N angle and correspondingly the scissor cuts the paper. If we want paper of varying dimensions, an elliptical geneva crank should be used.   
 http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
-3. To incorporate Geneva mechanism in paper cutting machine, one must analyze the comparison betwwen Velocity, Acceleration and jerk between the classical Geneva wheel mechanism and the proposed mechanism. This analysis presents a kinematic study of a mechanism incorporating a Geneva wheel and a gear train to achieve intermittent motion.The analysis and usage of elliptical crank in Geneva mechanism has been studied by Han Jiguang Yu Kang  
+3. To incorporate Geneva mechanism in paper cutting machine, one must analyze the comparison betwwen Velocity, Acceleration and jerk between the classical Geneva wheel mechanism and the proposed mechanism. This analysis presents a kinematic study of a mechanism incorporating a Geneva wheel and a gear train to achieve intermittent motion.The analysis and usage of elliptical crank in Geneva mechanism has been studied by Han Jiguang Yu Kang.
 http://ijrcs.org/wp-content/uploads/201807014.pdf
-4. 
+4. This research work is aimed for design and fabrication of a mechanically operated paper shearing machine. This machine can be used for other applications like Bending, Punching and Embossing. In this system, there is an integration of clamping and cutting mechanism, so the operator effort is reduced when compared to the existing types.  
 http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
-5. https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
+5.  
+https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
 6. http://ijermce.com/abstract.php?id=4223
 7. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
 8. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
