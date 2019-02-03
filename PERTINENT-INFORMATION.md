@@ -32,9 +32,10 @@ http://www.ijlera.com/papers/v2-i5/part-III/A5.pdf
 http://ijrcs.org/wp-content/uploads/201807014.pdf
 4. This research work is aimed for design and fabrication of a mechanically operated paper shearing machine. This machine can be used for other applications like Bending, Punching and Embossing. In this system, there is an integration of clamping and cutting mechanism, so the operator effort is reduced when compared to the existing types.  
 http://www.ijirset.com/upload/2016/may/272_55_Mechanically.pdf
-5.  
+5.  By increasing or decreasing the number of slots in the Geneva wheel, one can control the time interval of paper cutting and thus the length of each paper piece cut. The number of slots chosen can be four, six or any higher number. The basic criterion that has to be maintained while making Geneva wheel of any number of slots is that, the pin has to enter and leave the slots radially.
 https://www.irjet.net/archives/V4/i5/IRJET-V4I5425.pdf
-6. http://ijermce.com/abstract.php?id=4223
+6.  
+http://ijermce.com/abstract.php?id=4223
 7. https://www.scientificamerican.com/article/paper-cutting-machine-1853-09-03/
 8. https://www.emeraldinsight.com/doi/abs/10.1108/01445150310471437?journalCode=aa
 9. http://www.ijritcc.org/download/browse/Volume_5_Issues/April_17_Volume_5_Issue_4/1493183325_26-04-2017.pdf
