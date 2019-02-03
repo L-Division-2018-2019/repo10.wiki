@@ -10,7 +10,6 @@ Internet and YouTube videos.
 Geneva Mechanism is used in automated paper cutting machine. This system cuts the paper into pieces of equal length. The whole system works on a 12 V DC Motor. A shaft set is used to connect the Motor to the scissor, so that the cutting takes place at regular intervals. The scissor through a shaft is first connected to a Sprocket. This is joined to another sprocket through a rotating chain. The second sprocket connects the Geneva wheel. Geneva wheel ensures equal amount of paper feeding into the machine at each interval. A proper supporting frame is needed to maintain the co-ordination between the feeding and cutting of paper. [2]
 
 ![](https://user-images.githubusercontent.com/46915215/51920022-95064600-240a-11e9-91c8-b1a87863a201.png)
-
 <p align="center"> Fig.1.Geneva Mechanism[3]<\p>
 
 ### 2. ROTARY PAPER CUTTING MACHINE
