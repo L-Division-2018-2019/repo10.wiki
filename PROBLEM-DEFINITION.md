@@ -30,16 +30,15 @@
 **"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate."**
 
 # LIST OF CONSTRAINTS
-1. The Machine Cost should not cost more than Rs.5,000
-2. The Machine should not consume area more than 4 sq.fts
-3.  
+1. The Machine Cost should not exceed Rs.5,000
+2. The Machine should not consume area more than 4 sq.fts  
 
 # PROBLEM DEFINITION (version 1.2)
-**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000."**
+**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000."**
 
 # LIST OF FUNCTIONS
 1. The Machine should sense whether the paper is placed on the base or not.
 2. The Machine should cut the paper into number of pieces as per the wish of the user.
 
 # PROBLEM DEFINITION (version 1.3)
-**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and shuld not cost more than Rs.5,000. The Machine should cut the paper into number of pieces as per the user's wish, sensing whether the paper is placed on the base or not."**
+**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000. The Machine should cut the paper into number of pieces as per the user's input, and also sense whether the paper is kept on the base or not."**
