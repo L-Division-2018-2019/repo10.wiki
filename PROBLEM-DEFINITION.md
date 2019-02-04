@@ -31,10 +31,11 @@
 
 # LIST OF CONSTRAINTS
 1. The Machine Cost should not cost more than Rs.5,000
-2. The Machine should not consume area more than 4 sq.fts 
+2. The Machine should not consume area more than 4 sq.fts
+3.  
 
 # PROBLEM DEFINITION (version 1.2)
-**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and shuld not cost more than Rs.5,000."**
+**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000."**
 
 # LIST OF FUNCTIONS
 1. The Machine should sense whether the paper is placed on the base or not.
