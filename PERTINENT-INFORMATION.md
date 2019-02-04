@@ -62,6 +62,7 @@ The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontr
 ![](https://user-images.githubusercontent.com/46915215/51979427-1dd8bc80-24b3-11e9-94df-480bc9de8a8c.png)
 
 <p align="center">Fig.4.Arduino 2560[10]</p>
+
 ## 3. Rollers and Razor Blade
 Rollers are needed to feed the paper into the body of the machine and razor blades are needed to cut the paper at regular intervals. [11]
 
