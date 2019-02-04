@@ -57,7 +57,7 @@ Stepper Motor is a brushless DC motor which divides the entire rotation into equ
 <p align="center">Fig.3.Stepper Motor [8]</p>
 
 ### 2. Arduino Mega
-The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduuino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [9]
+The Arduino Mega 2560 is a microcontroller board based on Atmega 2560 microcontroller. The program codes for the operation of Arduino Mega 2560 is written in Arduino IDE Software. This board comes with 54 pins and 16 analog pins with a larger memory to store the code. [9]
 
 ![](https://user-images.githubusercontent.com/46915215/51979427-1dd8bc80-24b3-11e9-94df-480bc9de8a8c.png)
 
