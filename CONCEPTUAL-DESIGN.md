@@ -10,3 +10,21 @@
 </table>
 
 # BLACK BOX REPRESENTATION
+![](https://user-images.githubusercontent.com/46915215/52517015-3aff4f00-2c5a-11e9-9ac8-40e420926971.png)
+
+# LIST OF FUNCTIONS OF THE SYSTEM
+1. Accept the number of paper pieces to be cut and their size.
+2. Punch holes along the edge of the paper.
+3. Cut the paper into desired number of pieces and size.
+
+# FUNCTIONAL TREE
+
+# GLASS BOX REPRESENTATION
+
+# MORPHOLOGICAL CHART
+<table>
+<tr><td><b>Functions</b></td><td><b>Means 1</b></td><td><b>Means 2</b></td><td><b>Means 3</b></td><td><b>Means 4</b></td></tr>
+<tr><td><b>Accept the Input</b></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Punch the Paper</b></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Cut the Paper</b></td><td></td><td></td><td></td><td></td></tr>
+</table>
