@@ -21,7 +21,7 @@
 ![](https://user-images.githubusercontent.com/46984660/52520856-7fa7dc00-2c94-11e9-9ca3-fe450484fa82.png)
 
 # GLASS BOX REPRESENTATION
-https://user-images.githubusercontent.com/46984660/52547200-e4297f00-2deb-11e9-9abb-e33dac5e034b.png
+![](https://user-images.githubusercontent.com/46984660/52547200-e4297f00-2deb-11e9-9abb-e33dac5e034b.png)
 
 # MORPHOLOGICAL CHART
 <table>
