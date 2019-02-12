@@ -30,3 +30,49 @@
 <tr><td><b>Punch the Paper</b></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><b>Cut the Paper</b></td><td></td><td></td><td></td><td></td></tr>
 </table>
+
+# CONCEPTS GENERATED
+
+# OBJECTIVES IDENTIFIED
+1. 
+2.
+3.
+
+<caption>Table 3.2 Assigned Weightage to the Objectives</caption>
+<table>
+<tr><td><b>Objectives</b></td><td><b>Weightage</b></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
+
+# PUGH CHART
+<table>
+<tr><td><b>Objectives</b></td><td><b>Weightage</b></td><td><b>Design Idea 1</b></td><td><b>Design Idea 2</b></td><td><b>Design Idea 3</b></td><td><b>Design Idea 4</b></td></tr>
+<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>+Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>-Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Total</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+The Best Concept selected is _____________.
+
+# JUSTIFICATIONS
+<table>
+<tr><td>Design Idea</td><td>Objective</td><td>Score Given</td><td>Justifications</td></tr>
+<tr><td rowspan="3">1</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td rowspan="3">2</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td rowspan="3">3</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td rowspan="3">4</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+
+</table>
