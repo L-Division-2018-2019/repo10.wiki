@@ -26,7 +26,7 @@
 # MORPHOLOGICAL CHART
 <table>
 <tr><td><b>Functions</b></td><td><b>Means 1</b></td><td><b>Means 2</b></td></tr>
-<tr><td><b>Accept the Input</b></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Accept the Input</b></td><td></td><td></td></tr>
 <tr><td><b>Punch the Paper</b></td><td>Nail Mechanism</td><td>Punching Machine</td></tr>
 <tr><td><b>Cut the Paper</b></td><td>Scissors</td><td>Razor Blade</td></tr>
 </table>
@@ -49,29 +49,29 @@
 # PUGH CHART
 <table>
 <tr><td><b>Objectives</b></td><td><b>Weightage</b></td><td><b>Design Idea 1</b></td><td><b>Design Idea 2</b></td><td><b>Design Idea 3</b></td><td><b>Design Idea 4</b></td></tr>
-<tr><td><b>Safety and Portabilty</b></td><td>2</td><td></td><td></td><td></td><td>Datum</td></tr>
-<tr><td><b>Affordable</b></td><td></td><td>1</td><td></td><td></td><td>Datum</td></tr>
-<tr><td><b>Ease of Operation</b></td><td>0</td><td></td><td></td><td></td><td>Datum</td></tr>
-<tr><td><b>+Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b>-Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b>Total</b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Safety and Portabilty</b></td><td>2</td><td>++</td><td>-</td><td>-</td><td>Datum</td></tr>
+<tr><td><b>Affordable</b></td><td>1</td><td>++</td><td>+</td><td>--</td><td>Datum</td></tr>
+<tr><td><b>Ease of Operation</b></td><td>0</td><td>0</td><td>0</td><td>0</td><td>Datum</td></tr>
+<tr><td><b>+Score</b></td><td></td><td>6</td><td>+1</td><td>0</td><td>0</td></tr>
+<tr><td><b>-Score</b></td><td></td><td>0</td><td>-2</td><td>-4</td><td>0</td></tr>
+<tr><td><b>Total</b></td><td></td><td>6</td><td>-1</td><td>-4</td><td>0</td></tr>
 </table>
 
-The Best Concept selected is _____________.
+The Best Concept selected is **Design 1**.
 
 # JUSTIFICATIONS
 <table>
 <tr><td>Design Idea</td><td>Objective</td><td>Score Given</td><td>Justifications</td></tr>
-<tr><td rowspan="3">1</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td rowspan="3">2</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td rowspan="3">3</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td rowspan="3">4</td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td rowspan="3">1</td><td>Safety and Portability</td><td>++</td><td>In this proposed design, there are no sharp edges exposed. Also, the machine is compact in size and easily portable</td></tr>
+<tr><td>Affordable</td><td>++</td><td>The design comprises of materials like Iron nails, Rollers and Razor blades which are available at comparatively low cost, than the components that the datum design uses. </td></tr>
+<tr><td>Ease of Operation</td><td>0</td><td>Like in the datum design, the user has to give the number of pieces to be cut and the length of the paper. No more human interference is needed</td></tr>
+<tr><td rowspan="3">2</td><td>Safety and Portability</td><td>-</td><td>When compared to the Datum design, this design is more wide and thus is not easily portable.</td></tr>
+<tr><td>Affordable</td><td>+</td><td>This design uses a razor blade and a punching machine, which are easily available at low cost. But this design needs more number of rollers than the Datum design, which results in increase of manufacturing cost. </td></tr>
+<tr><td>Ease of Operation</td><td>0</td><td>Like in the datum design, the user has to give the number of pieces to be cut and the length of the paper. No more human interference is needed</td></tr>
+<tr><td rowspan="3">3</td><td>Safety and Portability</td><td>-</td><td>The structure of the design is heavy and wide. Parts like Geneva wheel and the scissor may get detached from the body easily, if it isn't handled with care. Also, the sharp edges of the scissor are exposed, which may harm the user, while operation.</td></tr>
+<tr><td>Affordable</td><td>--</td><td>The parts used here, viz. Geneva wheel, Chain rollers, etc. are comparatively very expensive than those of the Datum design.</td></tr>
+<tr><td>Ease of Operation</td><td>0</td><td>Like in the datum design, the user has to give the number of pieces to be cut and the length of the paper. No more human interference is needed</td></tr>
+<tr><td rowspan="3">4</td><td>Safety and Portability</td><td>0</td><td>Datum design is taken as the reference</td></tr>
+<tr><td>Affordable</td><td>0</td><td>Datum design is taken as the reference</td></tr>
+<tr><td>Ease of Operation</td><td>0</td><td>Datum design is taken as the reference</td></tr>
 </table>
