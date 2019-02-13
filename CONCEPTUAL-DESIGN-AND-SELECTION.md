@@ -34,24 +34,24 @@
 # CONCEPTS GENERATED
 
 # OBJECTIVES IDENTIFIED
-1.
-2.
-3.
+1. Safety and Portability
+2. Affordable
+3. Ease of Operation
 
 <caption>Table 3.2 Assigned Weightage to the Objectives</caption>
 <table>
 <tr><td><b>Objectives</b></td><td><b>Weightage</b></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Safety and Portability</td><td>2</td></tr>
+<tr><td>Affordable</td><td>1</td></tr>
+<tr><td>Ease of Operation</td><td>0</td></tr>
 </table>
 
 # PUGH CHART
 <table>
 <tr><td><b>Objectives</b></td><td><b>Weightage</b></td><td><b>Design Idea 1</b></td><td><b>Design Idea 2</b></td><td><b>Design Idea 3</b></td><td><b>Design Idea 4</b></td></tr>
-<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td><b></b></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><b>Safety and Portabilty</b></td><td>2</td><td></td><td></td><td></td><td>Datum</td></tr>
+<tr><td><b>Affordable</b></td><td></td><td>1</td><td></td><td></td><td>Datum</td></tr>
+<tr><td><b>Ease of Operation</b></td><td>0</td><td></td><td></td><td></td><td>Datum</td></tr>
 <tr><td><b>+Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><b>-Score</b></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td><b>Total</b></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -74,5 +74,4 @@ The Best Concept selected is _____________.
 <tr><td rowspan="3">4</td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
-
 </table>
