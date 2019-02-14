@@ -32,7 +32,8 @@
 </table>
 
 # CONCEPTS GENERATED
-
+1. Design Idea 1 
+![](https://user-images.githubusercontent.com/46915215/52761370-27c4f880-3039-11e9-99ae-3cac9c8dfaf8.png)
 # OBJECTIVES IDENTIFIED
 1. Safety and Portability
 2. Affordable
