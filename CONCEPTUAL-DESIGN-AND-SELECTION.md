@@ -26,7 +26,7 @@
 # MORPHOLOGICAL CHART
 <table>
 <tr><td><b>Functions</b></td><td><b>Means 1</b></td><td><b>Means 2</b></td></tr>
-<tr><td><b>Accept the Input</b></td><td></td><td></td></tr>
+<tr><td><b>Accept the Input</b></td><td>Using Arduino Programming</td><td></td></tr>
 <tr><td><b>Punch the Paper</b></td><td>Nail Mechanism</td><td>Punching Machine</td></tr>
 <tr><td><b>Cut the Paper</b></td><td>Scissors</td><td>Razor Blade</td></tr>
 </table>
