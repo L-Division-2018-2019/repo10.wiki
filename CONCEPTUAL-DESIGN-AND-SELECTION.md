@@ -21,14 +21,17 @@
 ![](https://user-images.githubusercontent.com/46984660/52520856-7fa7dc00-2c94-11e9-9ca3-fe450484fa82.png)
 
 # GLASS BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46984660/52715341-3fad6580-2fc2-11e9-8254-1298378c337f.png)
+
 
 # MORPHOLOGICAL CHART
 <table>
-<tr><td><b>Functions</b></td><td><b>Means 1</b></td><td><b>Means 2</b></td></tr>
-<tr><td><b>Accept the Input</b></td><td>Using Arduino Programming</td><td></td></tr>
-<tr><td><b>Punch the Paper</b></td><td>Nail Mechanism</td><td>Punching Machine</td></tr>
-<tr><td><b>Cut the Paper</b></td><td>Scissors</td><td>Razor Blade</td></tr>
+<tr><td><b>Functions</b></td><td><b>Means 1</b></td><td><b>Means 2</b></td><td><b>Means 3</b></td></tr>
+<tr><td><b>Accept the Input</b></td><td>Vocal</td><td>Push Button Mechanism</td><td>Touchscreen</td></tr>
+<tr><td><b>Sensing the Paper</b></td><td>IR Sensor</td><td></td><td></td><td></td></tr>
+<tr><td><b>Rolling the Paper</b></td><td>Chain Mechanism</td><td>Geneva Mechanism</td><td>Rolling Mechanism</td></tr>
+<tr><td><b>Punching the Paper</b></td><td>Linkage Mechanism</td><td>Punching Mechanism</td><td>Touchscreen</td></tr>
+<tr><td><b>Cutting the Paper</b></td><td>Mechanism of Scissors</td><td>Razor Blade Mechanism</td><td>Touchscreen</td></tr>
+<tr><td><b>Indication</b></td><td>Buzzer Mechanism</td><td>LED Lighting Mechanism</td><td>Display Message</td></tr>
 </table>
 
 # CONCEPTS GENERATED
