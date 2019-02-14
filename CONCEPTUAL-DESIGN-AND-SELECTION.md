@@ -20,8 +20,25 @@
 # FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46984660/52520856-7fa7dc00-2c94-11e9-9ca3-fe450484fa82.png)
 
+# USER INTERACTION - SYSTEM BEHAVIOUR TABLE
+<table>
+<tr><td>Step No.</td><td align="center" colspan="2">Accepting the Input</td></tr>
+<tr><td></td><td>User Action</td><td>System Behaviour</td></tr>
+<tr><td>01</td><td>Turns on the Machine</td><td>--</td></tr>
+<tr><td>02</td><td>Keeps the Paper on the Base</td><td>--</td></tr>
+<tr><td>03</td><td>--</td><td>Senses the Paper kept</td></tr>
+<tr><td>04</td><td>Gives the Input</td><td>--</td></tr>
+<tr><td>05</td><td>--</td><td>Checks the validity of the Input</td></tr>
+<tr><td>06</td><td>--</td><td>Starts Rolling the Paper</td></tr>
+<tr><td>07</td>--<td></td><td>Punches holes in the paper</td></tr>
+<tr><td>08</td><td>--</td><td>Cuts the paper</td></tr>
+<tr><td>09</td><td>--</td><td>Gives an Indication to the User at the end</td></tr>
+<tr><td>10</td><td>Collects the paper pieces</td><td>--</td></tr>
+<tr><td>11</td><td>Turns off the machine</td><td>--</td></tr>
+</table>
+
 # GLASS BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46915215/52763600-71fea780-3042-11e9-82fa-2388cc5a6693.png)
+
 
 # MORPHOLOGICAL CHART
 <table>
