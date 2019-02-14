@@ -41,20 +41,20 @@
 <caption>Table 3.2 Assigned Weightage to the Objectives</caption>
 <table>
 <tr><td><b>Objectives</b></td><td><b>Weightage</b></td></tr>
-<tr><td>Safety and Portability</td><td>2</td></tr>
-<tr><td>Affordable</td><td>1</td></tr>
-<tr><td>Ease of Operation</td><td>0</td></tr>
+<tr><td>Safety and Portability</td><td>9</td></tr>
+<tr><td>Affordable</td><td>7</td></tr>
+<tr><td>Ease of Operation</td><td>6</td></tr>
 </table>
 
 # PUGH CHART
 <table>
 <tr><td><b>Objectives</b></td><td><b>Weightage</b></td><td><b>Design Idea 1</b></td><td><b>Design Idea 2</b></td><td><b>Design Idea 3</b></td><td><b>Design Idea 4</b></td></tr>
-<tr><td><b>Safety and Portabilty</b></td><td>2</td><td>++</td><td>-</td><td>-</td><td>Datum</td></tr>
-<tr><td><b>Affordable</b></td><td>1</td><td>++</td><td>+</td><td>--</td><td>Datum</td></tr>
-<tr><td><b>Ease of Operation</b></td><td>0</td><td>0</td><td>0</td><td>0</td><td>Datum</td></tr>
-<tr><td><b>+Score</b></td><td></td><td>6</td><td>+1</td><td>0</td><td>0</td></tr>
-<tr><td><b>-Score</b></td><td></td><td>0</td><td>-2</td><td>-4</td><td>0</td></tr>
-<tr><td><b>Total</b></td><td></td><td>6</td><td>-1</td><td>-4</td><td>0</td></tr>
+<tr><td><b>Safety and Portabilty</b></td><td>9</td><td>++</td><td>-</td><td>-</td><td>Datum</td></tr>
+<tr><td><b>Affordable</b></td><td>7</td><td>++</td><td>+</td><td>--</td><td>Datum</td></tr>
+<tr><td><b>Ease of Operation</b></td><td>6</td><td>0</td><td>0</td><td>0</td><td>Datum</td></tr>
+<tr><td><b>+Score</b></td><td></td><td>32</td><td>+7</td><td>0</td><td>0</td></tr>
+<tr><td><b>-Score</b></td><td></td><td>0</td><td>-9</td><td>-23</td><td>0</td></tr>
+<tr><td><b>Total</b></td><td></td><td>32</td><td>-2</td><td>-23</td><td>0</td></tr>
 </table>
 
 The Best Concept selected is **Design 1**.
