@@ -1,5 +1,5 @@
 # GLASS BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46915215/52723284-3973b500-2fd3-11e9-856f-eb551c0873b6.png)
+
 
 # IDENTIFIED SUB-SYSTEMS LIST
 <table>
