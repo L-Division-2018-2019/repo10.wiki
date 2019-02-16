@@ -41,7 +41,7 @@
 ![](https://user-images.githubusercontent.com/46915215/52788808-11925900-3088-11e9-82ad-ecb1147a0bd0.png)
 
 # MORPHOLOGICAL CHART
-![](https://user-images.githubusercontent.com/46915215/52902900-501d4480-323d-11e9-85f0-5d3074a4e86d.png)
+
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
