@@ -4,8 +4,8 @@
 <caption>Table 3.1. List of Inputs and Outputs of the System</caption>
 <table>
 <tr><td><b>Inputs</b></td><td><b>Outputs</b></td></tr>
-<tr><td>Long Paper</td><td>Paper pieces of desired size</td></tr>
-<tr><td>Electrical Energy</td><td>Mechanical Energy</td></tr>
+<tr><td>Paper</td><td>Paper pieces of desired size</td></tr>
+<tr><td>Electrical Energy</td><td>Light Energy</td></tr>
 <tr><td>Number of Pieces and Size</td><td> - </td></tr>
 </table>
 
