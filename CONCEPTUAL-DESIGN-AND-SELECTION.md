@@ -51,7 +51,7 @@
 ![](https://user-images.githubusercontent.com/46984660/52895553-4d413600-31e2-11e9-9724-f52b48a5c7d3.png)
 
 ## Design Idea 3
-
+![](https://user-images.githubusercontent.com/46984660/52895571-92fdfe80-31e2-11e9-8719-7d02157eb7c5.png)
 
 ## Design Idea 4
 
