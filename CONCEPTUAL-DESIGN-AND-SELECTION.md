@@ -30,7 +30,7 @@
 <tr><td>04</td><td>Gives the Input</td><td>--</td></tr>
 <tr><td>05</td><td>--</td><td>Checks the validity of the Input</td></tr>
 <tr><td>06</td><td>--</td><td>Starts Rolling the Paper</td></tr>
-<tr><td>07</td>--<td></td><td>Punches holes in the paper</td></tr>
+<tr><td>07</td><td>--</td><td>Punches holes in the paper</td></tr>
 <tr><td>08</td><td>--</td><td>Cuts the paper</td></tr>
 <tr><td>09</td><td>--</td><td>Gives an Indication to the User at the end</td></tr>
 <tr><td>10</td><td>Collects the paper pieces</td><td>--</td></tr>
@@ -44,17 +44,17 @@
 ![](https://user-images.githubusercontent.com/46915215/52867184-5c829e00-3166-11e9-8abe-7b60c1baeb34.png)
 
 # CONCEPTS GENERATED
-1. Design Idea 1 
-![](https://user-images.githubusercontent.com/46915215/52761370-27c4f880-3039-11e9-99ae-3cac9c8dfaf8.png)
+## Design Idea 1 
 
-2. Design Idea 2
-![](https://user-images.githubusercontent.com/46915215/52761464-81c5be00-3039-11e9-9858-9a01ae6b863f.png)
 
-3. Design Idea 3
-![](https://user-images.githubusercontent.com/46915215/52761570-d8cb9300-3039-11e9-987e-e68e84c4478e.png)
+## Design Idea 2
 
-4. Design Idea 4
-![](https://user-images.githubusercontent.com/46915215/52761641-29db8700-303a-11e9-85c1-13c4d0dcab32.png)
+
+## Design Idea 3
+
+
+## Design Idea 4
+
 
 # OBJECTIVES IDENTIFIED
 1. Safety and Portability
