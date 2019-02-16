@@ -41,16 +41,7 @@
 ![](https://user-images.githubusercontent.com/46915215/52788808-11925900-3088-11e9-82ad-ecb1147a0bd0.png)
 
 # MORPHOLOGICAL CHART
-<table>
-<tr><td>Function</td><td>Means 1</td><td>Means 2</td><td>Means 3</td><td>Means 4</td></tr>
-<tr><td>Accepting the Input</td><td>Voice Mechanism</td><td>Touchscreen Mechanism</td><td>Switch Mechanism</td><td>Signal Sensing mechanism</td></tr>
-<tr><td>Sensing the Paper</td><td>IR Sensors</td></tr>
-<tr><td>Rolling the Paper</td><td>Roller Mechanism</td><td>Geneva Mechanism</td><td>Chain Mechanism</td><td>Pulley
-mechanism</td></tr>
-<tr><td>Punching the Paper</td><td>Linkage Mechanism</td><td>Punching Mechanism</td><td>Drilling Mechanism</td><td>Lever mechanism</td></tr>
-<tr><td>Cutting the Paper</td><td>Scissor Mechanism</td><td>Blade Mechanism</td><td>Guillotine Mechanism</td><td>Sliding mechanism</td></tr>
-<tr><td>Indication</td><td> LED Mechanism</td><td>Buzzer Mechanism</td><td>Display Mechanism</td></tr>
-</table>
+
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
