@@ -38,7 +38,7 @@
 </table>
 
 # GLASS BOX REPRESENTATION
-![](https://user-images.githubusercontent.com/46915215/52788808-11925900-3088-11e9-82ad-ecb1147a0bd0.png)
+![](https://user-images.githubusercontent.com/46984660/52910724-ca8fa800-32c1-11e9-83ef-98a8cf30dfbb.png)
 
 # MORPHOLOGICAL CHART
 ![](https://user-images.githubusercontent.com/46915215/52902974-552ec380-323e-11e9-8e3e-8c42656994a0.png)
