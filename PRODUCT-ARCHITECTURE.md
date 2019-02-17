@@ -55,3 +55,5 @@
 <tr><td>Material Interaction</td><td>---</td><td>---</td><td>---</td><td>Punched paper to be cut</td></tr>
 <tr><td>Spatial Interaction</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
 </table>
+
+# COMPONENT HIERARCHY 
