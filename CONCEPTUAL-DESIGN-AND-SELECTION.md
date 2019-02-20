@@ -51,10 +51,10 @@
 
 
 ## Design Idea 3
-https://user-images.githubusercontent.com/46915215/53093586-d4254400-353d-11e9-9349-819f8bf192d2.png
+![](https://user-images.githubusercontent.com/46915215/53093586-d4254400-353d-11e9-9349-819f8bf192d2.png)
 
 ## Design Idea 4
-
+![](https://user-images.githubusercontent.com/46915215/53093793-71807800-353e-11e9-8592-cf4e8b130a40.png)
 
 # OBJECTIVES IDENTIFIED
 1. Safety and Portability
