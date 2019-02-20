@@ -45,16 +45,16 @@
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
-![](https://user-images.githubusercontent.com/46984660/52895520-c68c5900-31e1-11e9-997e-db391dbe87d5.png)
+
 
 ## Design Idea 2
-![](https://user-images.githubusercontent.com/46984660/52895553-4d413600-31e2-11e9-9724-f52b48a5c7d3.png)
+
 
 ## Design Idea 3
-![](https://user-images.githubusercontent.com/46984660/52895571-92fdfe80-31e2-11e9-8719-7d02157eb7c5.png)
+
 
 ## Design Idea 4
-![](https://user-images.githubusercontent.com/46984660/52895623-2e8f6f00-31e3-11e9-8d1f-dfe4364940b2.png)
+
 
 # OBJECTIVES IDENTIFIED
 1. Safety and Portability
