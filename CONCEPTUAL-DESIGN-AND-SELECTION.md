@@ -110,19 +110,14 @@ The Best Concept selected is **Design 1**.
 8.https://i.ytimg.com/vi/glSHDgjy3e8/maxresdefault.jpg
 9.https://www.bbc.co.uk/staticarchive/97fe6399a4d793223ee9826adee2b5017e17d385.gif
 10.http://www.technologystudent.com/cams/linkag3a.gif
-
 11.https://images-na.ssl-images-amazon.com/images/I/71USM2bmU1L._SX466_.jpg
-
 12.http://engineering.myindialist.com/wp-content/uploads/2009/10/clip_image003.gif
 13.https://i.ytimg.com/vi/3318Kysu71k/maxresdefault.jpg
-
 14.https://m.media-amazon.com/images/S/aplus-media/vc/63859897-44f1-4235-b7ad-9b98e8fc7a7e.jpg
 15.http://4.imimg.com/data4/VG/HL/MY-24624518/thermocol-cutter-250x250.jpg
 16.http://www.who-invented-the.technology/images/guillotine.jpg
-
 17.https://images-na.ssl-images-amazon.com/images/I/51FJ3wn76gL._SX425_.jpg
 18.https://www.waytekwire.com/images/items/47654FL.gif
 19.https://ae01.alicdn.com/kf/HTB1QhSJRpXXXXcnapXXq6xXFXXXo/Free-Shipping-plastic-educational-toy-buzzers-lights-and-sounds-button-for-family-game-competition-quiz-buzzer.jpg_640x640.jpg
-
 20.https://ae01.alicdn.com/kf/HTB14x3eKpXXXXaSXpXXq6xXFXXXn/Leeman-Mini-LED-name-badge-indoor-advertising-small-led-display-screen-small-led-display-screen-very.jpg
 
