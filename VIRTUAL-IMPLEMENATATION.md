@@ -1,2 +1,5 @@
 # SUB - SYSTEM 1 - ROLLING THE PAPER
+## 3D MODEL OF THE SUB - SYSTEM
+![](https://user-images.githubusercontent.com/46915215/56340615-0a92de80-61d0-11e9-887d-8e99f311b931.png)
 
+## FLOWCHART OF OPERATION
