@@ -26,7 +26,7 @@
 
 # SUB - SYSTEM 2 - CUTTING THE PAPER
 ## 3D MODEL OF THE SUB - SYSTEM
-![](https://user-images.githubusercontent.com/46915215/56340615-0a92de80-61d0-11e9-887d-8e99f311b931.png)
+![](https://user-images.githubusercontent.com/46915215/56459322-7da67b80-63af-11e9-9320-30b66a9e824c.png)
 
 ## FLOWCHART OF OPERATION
 ![](https://user-images.githubusercontent.com/46915215/56344479-2c459300-61db-11e9-8077-3de2d8064f52.png)
@@ -47,5 +47,5 @@
 <tr><td>9<\td><td>Base Inner Walls<\td><td>5 mm foam sheet<\td><td>3 x 30 sq.cms<\td><td>4<\td><\tr>
 <tr><td>10<\td><td>Paper Base<\td><td>5 mm foam sheet<\td><td>21.5 x 30 sq.cms<\td><td>1<\td><\tr>
 <tr><td>11<\td><td>1' L Clmaps<\td><td>--<\td><td>--<\td><td>10<\td><\tr>
-<tr><td>12<\td><td>Nuts and Bolts<\td><td>--<\td><td>3 mm radius nuts and 15 mm bolt<\td><td>40<\td><\tr>
+
 <\table>
