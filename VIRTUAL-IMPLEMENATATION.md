@@ -29,7 +29,7 @@
 ![](https://user-images.githubusercontent.com/46915215/56459322-7da67b80-63af-11e9-9320-30b66a9e824c.png)
 
 ## FLOWCHART OF OPERATION
-![](https://user-images.githubusercontent.com/46915215/56344479-2c459300-61db-11e9-8077-3de2d8064f52.png)
+![](https://user-images.githubusercontent.com/46915215/56459504-3a99d780-63b2-11e9-91e5-37f546f749b6.png)
 
 ## CIRCUIT DIAGRAM
 
