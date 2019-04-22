@@ -39,4 +39,6 @@
 <tr><td>1<\td><td>DC Motor<\td><td>--<\td><td>9 V , 30 rpm<\td><td>1<\td><\tr>
 <tr><td>2<\td><td>Rack and Pinion<\td><td>--<\td><td>--<\td><td>1<\td><\tr>
 <tr><td>3<\td><td>Blade<\td><td>--<\td><td>--<\td><td>1<\td><\tr>
+<tr><td>4<\td><td>L clamps</td><td>--<\td><td>1"<\td><td>2</td></tr>
+<tr><td>5</td><td>Rack base</td><td>5 mm thick foam sheet</td><td>27 cm x 3 cm</td><td>4</td></tr>
 <\table>
