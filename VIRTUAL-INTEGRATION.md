@@ -11,7 +11,7 @@
 <tr><td>Sl. No.<\td><td>Part Name<\td><td>Material used<\td><td>Description<\td><td>Quantity<\td><\tr>
 <tr><td>1<\td><td>DC Motor<\td><td>--<\td><td>12 V , 60 rpm<\td><td>1<\td><\tr>
 <tr><td>2<\td><td>Roller Shaft<\td><td>Aluminium Metal Rod<\td><td>30 x 1.5<\td><td>1<\td><\tr>
-<tr><td>3<\td><td>Gears<\td><td>--<\td><td>Simple Spur Gears<\td>2<td><\td><\tr>
+<tr><td>3<\td><td>Gears<\td><td>--<\td><td>Simple Spur Gears<\td><td>2<\td><\tr>
 <tr><td>4<\td><td>IR Sensors<\td><td>--<\td><td>--<\td><td>3<\td><\tr>
 <tr><td>5<\td><td>Push Button<\td><td>--<\td><td>--<\td><td>1<\td><\tr>
 <tr><td>6<\td><td>LCD Display<\td><td>--<\td><td>16 x 2<\td><td>1<\td><\tr>
