@@ -35,55 +35,6 @@
 # PROGRAM
 #include<LiquidCrystal.h>
 LiquidCrystal lcd(2,3,4,5,6,7);
-void setup() 
-{
-  pinMode(8,INPUT);
-  pinMode(9,INPUT);
-  pinMode(10,OUTPUT);
-  pinMode(11,OUTPUT);
-  pinMode(12,OUTPUT);
-  pinMode(13,OUTPUT);
-  int Size=0,pieces=0,Size1,piece1;
-  lcd.begin(16,2);
-  lcd.print("Hello World!");
-  lcd.setCursor(0,1);
-  lcd.print("Insert the Paper");
-  if(digitalRead(9)==1)
-  {
-    lcd.setCursor(0,1);
-    lcd.print("Paper detected  ");
-    delay(2000);
-    lcd.setCursor(0,0);
-    lcd.print("Length    cm");
-    lcd.setCursor(0,1);
-    lcd.print("Cut    Pieces ");
-    for(Size=0;Size>=0;Size++)
-    {
-      lcd.setCursor(7,0);
-      lcd.print(Size);
-      if(digitalRead(8)==HIGH)
-      {
-        Size1=Size;
-        break; 
-      }
-      delay(1500);
-    }
-    for(pieces=0;pieces>=0;pieces++)
-    {
-      lcd.setCursor(4,1);
-      lcd.print(pieces);
-      if(digitalRead(8)==LOW)
-      {
-        piece1=piece;
-        break; 
-      }
-      delay(1500);
-    }
-  }
-}
-void loop()
-{
-  
-}
+
 
 # BUILT SUB - SYSTEM PHOTO
