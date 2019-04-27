@@ -12,7 +12,9 @@ The base is built with foam sheet.
 <tr><td>Outer Side Walls</td><td>5 mm thick foam sheet</td><td>7 x 30 sq.cms</td></tr>
 <tr><td>Inner and Upper Walls</td><td>5 mm thick foam sheet</td><td>3 x 30 sq.cms</td></tr>
 <tr><td>Paper Base</td><td>5 mm thick foam sheet</td><td>21.5 x 30 sq.cms</td></tr>
+<tr><td>Gear for Rolling</td><td>5 mm thick acrylic</td><td>15 mm diameter hole and 20 teeths</td></tr>
 </table>
+
 # INTERACTION ASPECT DETAILS
 <table>
 <tr><td align="center" colspan="3">Sub-System 1</td></tr>
@@ -94,3 +96,4 @@ void loop()
 }
 
 # BUILT SUB - SYSTEM PHOTO
+![](https://user-images.githubusercontent.com/46915215/56852765-c83e6f80-693c-11e9-9bf6-7b2243b2e92f.png)
