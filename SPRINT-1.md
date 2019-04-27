@@ -5,7 +5,14 @@
 # SUB - SYSTEM NAME 3 
 ## ROLLING THE PAPER
 # FABRICATION PLAN
-
+The base is built with foam sheet.
+<table>
+<tr><td>Part</td><td>Material used</td><td>Dimensions</td></tr>
+<tr><td>Lower Base</td><td>10 mm thick foam sheet</td><td>27.5 x 30 sq.cms</td></tr>
+<tr><td>Outer Side Walls</td><td>5 mm thick foam sheet</td><td>7 x 30 sq.cms</td></tr>
+<tr><td>Inner and Upper Walls</td><td>5 mm thick foam sheet</td><td>3 x 30 sq.cms</td></tr>
+<tr><td>Paper Base</td><td>5 mm thick foam sheet</td><td>21.5 x 30 sq.cms</td></tr>
+</table>
 # INTERACTION ASPECT DETAILS
 <table>
 <tr><td align="center" colspan="3">Sub-System 1</td></tr>
