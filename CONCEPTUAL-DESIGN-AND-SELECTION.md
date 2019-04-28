@@ -39,7 +39,7 @@
 ![](https://user-images.githubusercontent.com/46915215/56863594-f3c16880-69d5-11e9-9d6e-b4675f5a30d9.png)
 
 # MORPHOLOGICAL CHART
-![](https://user-images.githubusercontent.com/46915215/52902974-552ec380-323e-11e9-8e3e-8c42656994a0.png)
+![](https://user-images.githubusercontent.com/46915215/56863628-7518fb00-69d6-11e9-9761-ac3c632503c4.png)
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
@@ -99,23 +99,34 @@ The Best Concept selected is **Design 1**.
 
 # LINKS AND REFERNECES
 1.https://cdn.instructables.com/FGI/ACH3/ILV84Q0N/FGIACH3ILV84Q0N.LARGE.jpg
+
 2.https://www.buydisplay.com/media/catalog/product/cache/1/image/c577d1203d4a53d9f98182eb6081b1d6/7/_/7_inch_arduino_mega_touch_screen_shield_ssd1963_library_1.jpg
+
 3.http://playground.arduino.cc/uploads/Main/FGFS_basics_pushbutton.jpg
+
 4.https://static.episensor.com/wp-content/uploads/episensor_product.jpg
+
 5.https://5.imimg.com/data5/LX/JQ/MY-6870535/obstacle-avoidance-sensor-500x500.jpg
+
 6.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW-_HAJAMIA13zGyDHW0r2L97M3_l47vnATmFBxEChr5VtFx1R
+
 7.https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Geneva_mechanism_6spoke_animation.gif/240px-Geneva_mechanism_6spoke_animation.gif
+
 8.https://i.ytimg.com/vi/glSHDgjy3e8/maxresdefault.jpg
+
 9.https://www.bbc.co.uk/staticarchive/97fe6399a4d793223ee9826adee2b5017e17d385.gif
-10.http://www.technologystudent.com/cams/linkag3a.gif
-11.https://images-na.ssl-images-amazon.com/images/I/71USM2bmU1L._SX466_.jpg
-12.http://engineering.myindialist.com/wp-content/uploads/2009/10/clip_image003.gif
-13.https://i.ytimg.com/vi/3318Kysu71k/maxresdefault.jpg
+
 14.https://m.media-amazon.com/images/S/aplus-media/vc/63859897-44f1-4235-b7ad-9b98e8fc7a7e.jpg
+
 15.http://4.imimg.com/data4/VG/HL/MY-24624518/thermocol-cutter-250x250.jpg
+
 16.http://www.who-invented-the.technology/images/guillotine.jpg
+
 17.https://images-na.ssl-images-amazon.com/images/I/51FJ3wn76gL._SX425_.jpg
+
 18.https://www.waytekwire.com/images/items/47654FL.gif
+
 19.https://ae01.alicdn.com/kf/HTB1QhSJRpXXXXcnapXXq6xXFXXXo/Free-Shipping-plastic-educational-toy-buzzers-lights-and-sounds-button-for-family-game-competition-quiz-buzzer.jpg_640x640.jpg
+
 20.https://ae01.alicdn.com/kf/HTB14x3eKpXXXXaSXpXXq6xXFXXXn/Leeman-Mini-LED-name-badge-indoor-advertising-small-led-display-screen-small-led-display-screen-very.jpg
 
