@@ -17,7 +17,7 @@
 2. Cut the paper into desired number of pieces and size.
 
 # FUNCTIONAL TREE
-![](https://user-images.githubusercontent.com/46984660/52910885-ed22c080-32c3-11e9-97e7-aab4e196c738.png)
+![](https://user-images.githubusercontent.com/46915215/56863562-75fd5d00-69d5-11e9-9b43-02d9d3fa2ef4.png)
 
 # USER INTERACTION - SYSTEM BEHAVIOUR TABLE
 <table>
