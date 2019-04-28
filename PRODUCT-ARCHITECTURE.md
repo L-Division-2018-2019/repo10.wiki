@@ -47,3 +47,4 @@
 </table>
 
 # COMPONENT HIERARCHY 
+![](https://user-images.githubusercontent.com/46915215/56863831-05583f80-69d9-11e9-8a48-da6fc78a3ad2.png)
