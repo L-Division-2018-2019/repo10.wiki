@@ -40,7 +40,6 @@ c# LITERATURE SURVEY
 1. The Machine should sense whether the paper is placed on the base or not.
 2. The Machine should cut the paper into number of pieces as per the user's input.
 3. The Machine gives an indication/alarm if the paper fed is not enough for the task given.
-4. The machine should punch holes in the paper
 
 # PROBLEM DEFINITION (version 1.3)
-**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000. The Machine should cut the paper into number of pieces as per the user's input, senses whether the paper is kept on the base or not and gives an indication if the paper fed for the task is not enough.It should punch holes in the paper before cutting it."**
+**"Design a Paper Cutting Machine which cuts paper into linear pieces. The Machine should be Safe (i.e. shock proof and sharp edges not exposed) and portable, affordable and easy to operate.The Machine should not consume area more than 4 sq.fts and should not cost more than Rs.5,000. The Machine should cut the paper into number of pieces as per the user's input, senses whether the paper is kept on the base or not and gives an indication if the paper fed for the task is not enough."**
