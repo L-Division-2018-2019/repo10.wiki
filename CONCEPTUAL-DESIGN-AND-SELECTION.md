@@ -55,7 +55,7 @@
 <caption>Fig. 6. Design Idea 2</caption>
 
 ## Design Idea 3
-
+![](https://user-images.githubusercontent.com/46915215/57193189-4eb70a80-6f56-11e9-8c2b-b4519336a217.png)
 <caption>Fig. 7. Design Idea 3</caption>
 
 ## Design Idea 4
