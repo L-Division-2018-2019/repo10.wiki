@@ -11,6 +11,7 @@
 
 # BLACK BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/46915215/52517015-3aff4f00-2c5a-11e9-9ac8-40e420926971.png)
+<caption>Fig. 1. Black Box Representation</caption>
 
 # LIST OF FUNCTIONS OF THE SYSTEM
 1. Accept the number of paper pieces to be cut and their size.
@@ -18,6 +19,7 @@
 
 # FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46915215/56863562-75fd5d00-69d5-11e9-9b43-02d9d3fa2ef4.png)
+<caption>Fig. 2. Functional Tree</caption>
 
 # USER INTERACTION - SYSTEM BEHAVIOUR TABLE
 <table>
@@ -37,16 +39,20 @@
 
 # GLASS BOX REPRESENTATION
 ![](https://user-images.githubusercontent.com/46915215/56863594-f3c16880-69d5-11e9-9d6e-b4675f5a30d9.png)
+<caption>Fig. 3. Glass Box Representation</caption>
 
 # MORPHOLOGICAL CHART
 ![](https://user-images.githubusercontent.com/46915215/56863628-7518fb00-69d6-11e9-9761-ac3c632503c4.png)
+<caption>Fig. 4. Morphological Chart</caption>
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
 ![](https://user-images.githubusercontent.com/46915215/53093452-7690f780-353d-11e9-98f7-3abc337fee67.png)
+<caption>Fig. 5. Design Idea 1</caption>
 
 ## Design Idea 2
 ![](https://user-images.githubusercontent.com/46915215/53094533-62022e80-3540-11e9-8f5f-73a539e1653a.png)
+<caption>Fig. 6. Design Idea 2</caption>
 
 ## Design Idea 3
 ![](https://user-images.githubusercontent.com/46915215/53093586-d4254400-353d-11e9-9349-819f8bf192d2.png)
