@@ -25,15 +25,18 @@ void setup()
 
   pinMode(13,OUTPUT);
 
-  int Size=0,pieces=0,Size1,piece1;
+  int pieces=0,piece1,count;
 
   lcd.begin(16,2);
 
-  lcd.print("Hello World!");
+  while(digitalRead(9)!=0)
+  {
+    lcd.print("Hello World!");
 
-  lcd.setCursor(0,1);
+    lcd.setCursor(0,1);
 
-  lcd.print("Insert the Paper");
+    lcd.print("Insert the Paper");
+  }
 
   if(digitalRead(9)==1)
 
@@ -47,33 +50,11 @@ void setup()
 
     lcd.setCursor(0,0);
 
-    lcd.print("Length    cm");
+    lcd.print("Select Quantity ");
 
     lcd.setCursor(0,1);
 
     lcd.print("Cut    Pieces ");
-
-    for(Size=0;Size>=0;Size++)
-
-    {
-
-      lcd.setCursor(7,0);
-
-      lcd.print(Size);
-
-      if(digitalRead(8)==HIGH)
-
-      {
-
-        Size1=Size;
-
-        break; 
-
-      }
-
-      delay(1500);
-
-    }
 
     for(pieces=0;pieces>=0;pieces++)
 
@@ -83,7 +64,7 @@ void setup()
 
       lcd.print(pieces);
 
-      if(digitalRead(8)==LOW)
+      if(digitalRead(8)==HIGH)
 
       {
 
@@ -99,8 +80,6 @@ void setup()
 
   }
 
-  time1=size1/(60*1.5);
-
   while(digitalRead(9)==1)
 
   {
@@ -109,39 +88,35 @@ void setup()
 
       digitalWrite(11,LOW);
 
-      delay();      //delay for paper travelling from roller to cutter 
+      delay(15000);
 
       for(count=0;count<piece1;count++)
 
       {
 
-        digitalWrite(10,HIGH);
-
-        digitalWrite(11,LOW);
-
-        delay(time1);   //delay to move required length of paper
-
-        digitalWrite(10,HIGH);
-
-        digitalWrite(11,HIGH);
-
         digitalWrite(12,HIGH);
 
         digitalWrite(13,LOW);
 
-        delay();    //delay for blade to move from one end to the other
+        delay(8000);    //delay for blade to move from one end to the other
 
-        digitalWrite(10,HIGH);
+        digitalWrite(12,HIGH);
 
-        digitalWrite(11,HIGH);
+        digitalWrite(13,HIGH);
+        
+        delay(2000);
 
         digitalWrite(12,LOW);
 
         digitalWrite(13,HIGH);
 
-        delay();    //delay for blade to move from one end to the other
+        delay(8000);
 
-        count++;
+        digitalWrite(12,LOW);
+
+        digitalWrite(13,LOW);
+
+        delay();    //delay for blade to move from one end to the other
 
       }
 
