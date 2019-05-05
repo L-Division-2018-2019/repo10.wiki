@@ -1,9 +1,11 @@
 # SUB - SYSTEM 1 - ROLLING THE PAPER
 ## 3D MODEL OF THE SUB - SYSTEM
 ![](https://user-images.githubusercontent.com/46915215/56340615-0a92de80-61d0-11e9-887d-8e99f311b931.png)
+<caption>Fig. 1. 3D Model of Paper Rolling Sub-system</caption>
 
 ## FLOWCHART OF OPERATION
 ![](https://user-images.githubusercontent.com/46915215/56344479-2c459300-61db-11e9-8077-3de2d8064f52.png)
+<caption>Fig. 2. Flowchart for Rolling of Paper</caption>
 
 ## CIRCUIT DIAGRAM
 
@@ -28,9 +30,11 @@
 # SUB - SYSTEM 2 - CUTTING THE PAPER
 ## 3D MODEL OF THE SUB - SYSTEM
 ![](https://user-images.githubusercontent.com/46915215/56459322-7da67b80-63af-11e9-9320-30b66a9e824c.png)
+<caption>Fig. 4. 3D Model for Cutting the Paper</caption>
 
 ## FLOWCHART OF OPERATION
 ![](https://user-images.githubusercontent.com/46915215/56459504-3a99d780-63b2-11e9-91e5-37f546f749b6.png)
+<caption>Fig. 5. Flowchart for Cutting of Paper</caption>
 
 ## CIRCUIT DIAGRAM
 
