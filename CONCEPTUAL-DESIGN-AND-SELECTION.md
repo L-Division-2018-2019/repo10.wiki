@@ -47,7 +47,7 @@
 
 # CONCEPTS GENERATED
 ## Design Idea 1 
-
+![](https://user-images.githubusercontent.com/46915215/57192948-c9caf180-6f53-11e9-976e-87d108046c4b.png)
 <caption>Fig. 5. Design Idea 1</caption>
 
 ## Design Idea 2
