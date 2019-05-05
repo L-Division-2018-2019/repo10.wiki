@@ -145,3 +145,4 @@ void loop()
 
 # BUILT SUB - SYSTEM PHOTO
 ![](https://user-images.githubusercontent.com/46915215/56852765-c83e6f80-693c-11e9-9bf6-7b2243b2e92f.png)
+<caption>Fig. 1. Built Sub - system Photo</caption>
