@@ -7,6 +7,7 @@
 <caption>Fig. 2. Flowchart for Integrated System</caption>
 
 # CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46915215/57194102-57acd980-6f60-11e9-9083-c5f22cd7a4d2.png)
 
 # BOM
 <caption>Table 1. Bill of Materials for Integrated System</caption>
