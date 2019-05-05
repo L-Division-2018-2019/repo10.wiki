@@ -59,7 +59,7 @@
 <caption>Fig. 7. Design Idea 3</caption>
 
 ## Design Idea 4
-
+![](https://user-images.githubusercontent.com/46915215/57192895-3ee9f700-6f53-11e9-9544-f8bcf2d25517.png)
 <caption>Fig. 8. Design Idea 4</caption>
 
 # OBJECTIVES IDENTIFIED
