@@ -58,19 +58,18 @@ void setup()
 
   pinMode(11,OUTPUT);
 
-  pinMode(12,OUTPUT);
-
-  pinMode(13,OUTPUT);
-
-  int Size=0,pieces=0,Size1,piece1;
+  int pieces=0,piece1;
 
   lcd.begin(16,2);
 
-  lcd.print("Hello World!");
+  while(digitalRead(9)!=0)
+  {
+     lcd.print("Hello World!");
 
-  lcd.setCursor(0,1);
+     lcd.setCursor(0,1);
 
-  lcd.print("Insert the Paper");
+     lcd.print("Insert the Paper");
+  }
 
   if(digitalRead(9)==1)
 
@@ -84,33 +83,11 @@ void setup()
 
     lcd.setCursor(0,0);
 
-    lcd.print("Length    cm");
+    lcd.print("Select Quantity ");
 
     lcd.setCursor(0,1);
 
     lcd.print("Cut    Pieces ");
-
-    for(Size=0;Size>=0;Size++)
-
-    {
-
-      lcd.setCursor(7,0);
-
-      lcd.print(Size);
-
-      if(digitalRead(8)==HIGH)
-
-      {
-
-        Size1=Size;
-
-        break; 
-
-      }
-
-      delay(1500);
-
-    }
 
     for(pieces=0;pieces>=0;pieces++)
 
@@ -120,7 +97,7 @@ void setup()
 
       lcd.print(pieces);
 
-      if(digitalRead(8)==LOW)
+      if(digitalRead(8)==HIGH)
 
       {
 
