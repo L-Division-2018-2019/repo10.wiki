@@ -8,6 +8,7 @@
 <caption>Fig. 2. Flowchart for Rolling of Paper</caption>
 
 ## CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46915215/57193723-1a464d00-6f5c-11e9-8005-08a053a55826.png)
 
 ## BOM
 <table>
