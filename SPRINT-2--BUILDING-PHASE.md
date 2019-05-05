@@ -38,7 +38,7 @@ void setup()
     lcd.print("Insert the Paper");
   }
 
-  if(digitalRead(9)==1)
+  if(digitalRead(9)==0)
 
   {
 
@@ -80,7 +80,7 @@ void setup()
 
   }
 
-  while(digitalRead(9)==1)
+  while(digitalRead(9)==0)
 
   {
 
@@ -116,7 +116,7 @@ void setup()
 
         digitalWrite(13,LOW);
 
-        delay();    //delay for blade to move from one end to the other
+        delay(2000);    //delay for blade to move from one end to the other
 
       }
 
