@@ -9,8 +9,10 @@
 
 ## CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46915215/57193723-1a464d00-6f5c-11e9-8005-08a053a55826.png)
+<caption>Fig. 3. Circuit Diagram for Rolling of Paper</caption>
 
 ## BOM
+<caption>Table 1. Bill of Materials for Rolling of Paper</caption>
 <table>
 <tr><td>Sl. No.<\td><td>Part Name<\td><td>Material used<\td><td>Description<\td><td>Quantity<\td><\tr>
 <tr><td>1<\td><td>DC Motor<\td><td>--<\td><td>12 V , 60 rpm<\td><td>1<\td><\tr>
@@ -42,6 +44,7 @@
 <caption>Fig. 6. Circuit Diagram for Cutting of Paper</caption>
 
 ## BOM
+<caption>Table 2. Bill of Materials for Cutting Paper</caption>
 <table>
 <tr><td>Sl. No.<\td><td>Part Name<\td><td>Material used<\td><td>Description<\td><td>Quantity<\td><\tr>
 <tr><td>1<\td><td>DC Motor<\td><td>--<\td><td>9 V , 30 rpm<\td><td>1<\td><\tr>
