@@ -9,6 +9,7 @@
 # CIRCUIT DIAGRAM
 
 # BOM
+<caption>Table 1. Bill of Materials for Integrated System</caption>
 <table>
 <tr><td>Sl. No.<\td><td>Part Name<\td><td>Material used<\td><td>Description<\td><td>Quantity<\td><\tr>
 <tr><td>1<\td><td>DC Motor<\td><td>--<\td><td>12 V , 60 rpm<\td><td>1<\td><\tr>
