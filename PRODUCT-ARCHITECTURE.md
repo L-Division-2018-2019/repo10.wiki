@@ -1,5 +1,6 @@
 # GLASS BOX REPRESENTATION WITH CLUSTERING OF SYSTEM
 ![](https://user-images.githubusercontent.com/46915215/56863743-cb3a6e00-69d7-11e9-86a2-46263325c1f6.png)
+<caption>Fig. 1. Glass Box Representation with Clustering of System</caption>
 
 # IDENTIFIED SUB-SYSTEMS LIST
 <table>
@@ -48,3 +49,4 @@
 
 # COMPONENT HIERARCHY 
 ![](https://user-images.githubusercontent.com/46915215/56863831-05583f80-69d9-11e9-8a48-da6fc78a3ad2.png)
+<caption>Fig. 2. Component Hierarchy</caption>
