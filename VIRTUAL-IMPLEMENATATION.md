@@ -37,6 +37,8 @@
 <caption>Fig. 5. Flowchart for Cutting of Paper</caption>
 
 ## CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46915215/57193312-1f54cd80-6f57-11e9-9eae-6e7e6c6610cf.png)
+<caption>Fig. 6. Circuit Diagram for Cutting of Paper</caption>
 
 ## BOM
 <table>
